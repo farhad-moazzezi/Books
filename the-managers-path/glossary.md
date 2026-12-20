@@ -4,148 +4,148 @@
 
 | اصطلاح انگلیسی | معادل فارسی | یادداشت |
 |---|---|---|
-| manager | مدیر | |
-| management | مدیریت | |
-| engineering management | مدیریت مهندسی | |
-| mentor | منتور | |
-| mentoring | منتورینگ | |
-| mentee | منتورشونده | |
-| tech lead | راهبر فنی | در اولین کاربرد با (Tech Lead) همراه شود |
-| one-on-one | جلسهٔ یک‌به‌یک | جلسهٔ دوره‌ای مدیر با هر عضو تیم؛ گاهی به‌صورت «1-1» |
-| feedback | بازخورد | |
-| performance review | ارزیابی عملکرد | |
-| report | عضو زیرمجموعه | کسی که مدیرش مستقیماً شما هستید |
-| Director of Engineering | مدیر ارشد مهندسی | (Director of Engineering) در اولین کاربرد |
-| coach | کوچ | |
-| hands-on expertise | تخصص عملی | (hands-on) در اولین کاربرد |
-| senior leadership | رهبری ارشد | |
-| career path | مسیر شغلی | |
-| startup | استارتاپ | |
-| distributed systems | سیستم‌های توزیع‌شده | |
-| micromanager | میکرومنیجر | (micromanager) در اولین کاربرد |
-| promotion | ارتقا | |
-| Ask the CTO | از CTO بپرسید | نام باکس‌های تکرارشوندهٔ کتاب |
-| Good Manager, Bad Manager | مدیر خوب، مدیر بد | نام باکس‌های تکرارشوندهٔ کتاب |
-| Challenging Situations | وضعیت‌های چالش‌برانگیز | نام بخش‌های تکرارشوندهٔ کتاب |
-| errata | فهرست اشتباهات | (errata) در اولین کاربرد |
-| stretch project | پروژهٔ رشددهنده | (stretch project) در اولین کاربرد |
-| individual contributor | مشارکت‌کنندهٔ انفرادی | (individual contributor) در اولین کاربرد |
-| career ladder | نردبان شغلی | (career ladder) در اولین کاربرد |
-| design doc | سند طراحی | (design doc) در اولین کاربرد |
-| compensation | حقوق و مزایا | (compensation) در اولین کاربرد |
-| peer | هم‌تراز | (peer) در اولین کاربرد |
-| managing up | مدیریت رو به بالا | (managing up) در اولین کاربرد |
-| mentor-manager | مدیرِ منتور | (mentor-manager) در اولین کاربرد |
-| advocate | حامی | در معنای مدیری که از ارتقای فرد حمایت می‌کند |
-| benign neglect | بی‌توجهیِ خوش‌خیم | (benign neglect) در اولین کاربرد |
-| self-review | خودارزیابی | |
-| work–life balance | تعادل کار و زندگی | |
-| status meeting | جلسهٔ گزارش وضعیت | |
-| intern / internship | کارآموز / کارآموزی | |
-| new hire | تازه‌وارد | |
-| junior | تازه‌کار | در برابر ارشد (senior) |
-| onboarding | آشناسازی | (onboarding) در اولین کاربرد |
-| milestone | نقطهٔ عطف | |
-| pair programming | برنامه‌نویسی زوجی | |
-| unit testing | تست واحدی | |
-| codebase | کدبیس | |
-| alpha geek | گیکِ آلفا | (alpha geek) در اولین کاربرد |
-| emotional labor | کارِ عاطفی | (emotional labor) در اولین کاربرد |
-| soft skills | مهارت‌های نرم | |
-| underrepresented groups | گروه‌های کم‌نمایش | |
-| demo day | روزِ دمو | |
-| principal engineer | principal engineer | حفظ انگلیسی؛ عنوان شغلی |
-| empathy | همدلی | |
-| pipeline (hiring) | خطِ لولهٔ استخدام | |
-| technical debt | بدهیِ فنی | |
-| on-call | روی‌کال | نوبت‌بندیِ آماده‌باشِ حضوری/پاسخ‌گویی |
-| refactoring | بازآرایی | (refactoring) در اولین کاربرد |
-| process czar | تزارِ فرایند | (process czar) در اولین کاربرد |
-| staff engineer | مهندس استاف | حفظ staff؛ عنوان شغلی |
-| premortem | پیش‌مرگ | (premortem) در اولین کاربرد |
-| yak shaving | yak shaving | حفظ انگلیسی؛ کارهای فرعیِ زنجیره‌ای |
-| maker's schedule / manager's schedule | برنامهٔ سازنده / برنامهٔ مدیر | |
-| agile | چابک | |
-| waterfall | آبشاری | |
-| influencing without authority | نفوذِ بدونِ اقتدار | |
-| product manager | مدیر محصول | |
-| product roadmap | نقشهٔ راهِ محصول | |
-| silver bullet | گلولهٔ نقره‌ای | |
-| scope (of responsibility) | دامنهٔ مسئولیت | |
-| direct report | عضو زیرمجموعهٔ مستقیم | |
-| 30/60/90-day plan | برنامهٔ ۳۰/۶۰/۹۰ روزه | |
-| performance improvement plan | برنامهٔ بهبودِ عملکرد | (performance improvement plan) در اولین کاربرد |
-| 360 review | ارزیابیِ ۳۶۰ | |
-| delegation / delegator | واگذاری / واگذارکننده | |
-| autonomy | خودمختاری | |
-| Peter Principle | اصلِ پیتر | (Peter Principle) |
-| up or out | بالا یا بیرون | |
-| coaching out | مربی‌گری به بیرون | |
-| standup (meeting) | استندآپ | جلسهٔ روزانهٔ کوتاه ایستاده |
-| continuous feedback | بازخوردِ مستمر | |
-| mishire | استخدامِ بد | |
-| self-review | خودارزیابی | (در ارزیابی ۳۶۰) |
-| grain of salt | با تردید | معادلِ فارسیِ تعبیرِ انگلیسی |
-| engineering lead | راهبرِ مهندسی | عنوان شغلی در RTR |
-| sustainability | پایداری | به‌جای «بدهی فنی» در برنامه‌ریزی |
-| shipping / release | انتشار | |
-| brilliant jerk | مزخرفِ درخشان | (brilliant jerk) در اولین کاربرد |
-| noncommunicator | بی‌ارتباطی | |
-| psychological safety | امنیتِ روانی | |
-| culture fit | تناسبِ فرهنگی | |
-| retrospective | پس‌نگری | جلسهٔ مرور در پایانِ اسپرینت |
-| shield (manager as) | سپر | |
-| data-driven | داده‌محور | |
-| doubling rule | قاعدهٔ دوبرابرکردن | |
-| crunch period | دورهٔ فشار | |
-| relatedness | پیوند | حسِ پیوندِ میان‌فردی |
-| technical credibility | اعتبارِ فنی | |
-| sustaining engineering | نگهداشتِ مهندسی | |
-| importance vs. urgency | اهمیت در برابرِ فوریت | |
-| plate spinning | چرخاندنِ بشقاب‌ها | استعارهٔ مدیریتِ هم‌زمان |
-| delegation matrix | ماتریسِ واگذاری | جدول ۶-۲: سادگی/پیچیدگی × بسامد |
-| warning signs | نشانه‌های هشدار | |
-| in-group / clique | درون‌گروه / دارومدرمانه | |
-| purpose-based binding | پیوندِ مقصد-محور | |
-| first team | تیمِ نخست | هم‌ترازان در سراسرِ شرکت |
-| postmortem | کالبدشکافیِ حادثه | (postmortem) |
-| feature toggle | کلیدِ ویژگی | (feature toggle) |
-| escalation (support) | پشتیبانیِ رده‌بالا | (escalation) |
-| burnout | فرسودگی | |
-| skip-level meeting | جلسهٔ غیرمستقیم | با اعضایِ زیرمجموعهٔ غیرمستقیم |
-| open-door policy | سیاستِ درِ باز | |
-| managing up | مدیریتِ رو‌به‌بالا | (در این فصل: نمایشِ خوب به مدیرِ بالاتر) |
-| people pleaser | خوش‌نودِ آدم‌ها | (people pleaser) در اولین کاربرد |
-| control freak | وسواسیِ کنترل | (control freak) در اولین کاربرد |
-| taskmaster | کارگزارِ سخت‌گیر | |
-| reference check | بررسیِ مراجع | |
-| servant leadership | رهبریِ خدمتگزار | |
-| black box (team as) | جعبهٔ سیاه | استعارهٔ تیم در دیباگِ سازمانی |
-| Schrödinger's cat | گربهٔ شرودینگر | مشاهده، نتیجه را تغییر می‌دهد |
-| tiebreaker | داورِ نهایی | |
-| gut check | حسِ درونی | |
-| nudging | هل‌دادنِ ملایم | یکی از چهار کارِ مدیریتی گرو |
-| role modeling | الگوسازیِ نقش | |
-| R&D | پژوهش و توسعه | حفظ مخفف |
-| visionary | روشن‌بین | (visionary) در این فصل |
-| ground game | بازیِ زمینی | استعارهٔ اجرای جزئی‌محور |
-| figurehead | چهرهٔ تشریفاتی | |
-| cone of silence | مخروطِ سکوت | اختلافاتِ تیمِ رهبری به بیرون نمی‌رود |
-| The Echo | پژواک | اثرِ رفتارِ رهبر بر فرهنگِ تیم |
-| True North | قطب‌نمایِ شمالی | اصولِ بنیادیِ هر کارکرد |
-| culture of fear | فرهنگِ ترس | |
-| first-team focus | تمرکزِ تیمِ نخست | (فصل ۶) |
-| scrappy startup | استارتاپِ جوانمرد | مدلِ بی‌ساختارِ نخستین |
-| culture fit | تناسبِ فرهنگی | بر اساسِ ارزش‌ها نه دوستی |
-| career ladder | نردبانِ شغلی | |
-| salary band | باندِ حقوقی | بازهٔ حداقل-حداکثرِ هر سطح |
-| keystone promotion | ارتقای سنگ‌بنا | جشن‌گرفته و مشترک |
-| up or out | بالا یا بیرون | |
-| Conway's Law | قانونِ کانوی | طراحی‌ها رونوشتِ ساختارِ ارتباطی‌اند |
-| pod / squad | پاد / اسکواد | تیمِ بین‌وظیفه‌ای |
-| postmortem / learning review | کالبدشکافی / مرورِ یادگیری | |
-| architecture review | بازبینیِ معماری | |
-| linter | linter | حفظ انگلیسی؛ ابزارِ قالب‌بندیِ خودکار |
+| <a id="g-manager"></a>manager | مدیر | |
+| <a id="g-management"></a>management | مدیریت | |
+| <a id="g-engineering-management"></a>engineering management | مدیریت مهندسی | |
+| <a id="g-mentor"></a>mentor | منتور | |
+| <a id="g-mentoring"></a>mentoring | منتورینگ | |
+| <a id="g-mentee"></a>mentee | منتورشونده | |
+| <a id="g-tech-lead"></a>tech lead | راهبر فنی | در اولین کاربرد با (Tech Lead) همراه شود |
+| <a id="g-one-on-one"></a>one-on-one | جلسهٔ یک‌به‌یک | جلسهٔ دوره‌ای مدیر با هر عضو تیم؛ گاهی به‌صورت «1-1» |
+| <a id="g-feedback"></a>feedback | بازخورد | |
+| <a id="g-performance-review"></a>performance review | ارزیابی عملکرد | |
+| <a id="g-report"></a>report | عضو زیرمجموعه | کسی که مدیرش مستقیماً شما هستید |
+| <a id="g-director-of-engineering"></a>Director of Engineering | مدیر ارشد مهندسی | (Director of Engineering) در اولین کاربرد |
+| <a id="g-coach"></a>coach | کوچ | |
+| <a id="g-hands-on-expertise"></a>hands-on expertise | تخصص عملی | (hands-on) در اولین کاربرد |
+| <a id="g-senior-leadership"></a>senior leadership | رهبری ارشد | |
+| <a id="g-career-path"></a>career path | مسیر شغلی | |
+| <a id="g-startup"></a>startup | استارتاپ | |
+| <a id="g-distributed-systems"></a>distributed systems | سیستم‌های توزیع‌شده | |
+| <a id="g-micromanager"></a>micromanager | میکرومنیجر | (micromanager) در اولین کاربرد |
+| <a id="g-promotion"></a>promotion | ارتقا | |
+| <a id="g-ask-the-cto"></a>Ask the CTO | از CTO بپرسید | نام باکس‌های تکرارشوندهٔ کتاب |
+| <a id="g-good-manager-bad-manager"></a>Good Manager, Bad Manager | مدیر خوب، مدیر بد | نام باکس‌های تکرارشوندهٔ کتاب |
+| <a id="g-challenging-situations"></a>Challenging Situations | وضعیت‌های چالش‌برانگیز | نام بخش‌های تکرارشوندهٔ کتاب |
+| <a id="g-errata"></a>errata | فهرست اشتباهات | (errata) در اولین کاربرد |
+| <a id="g-stretch-project"></a>stretch project | پروژهٔ رشددهنده | (stretch project) در اولین کاربرد |
+| <a id="g-individual-contributor"></a>individual contributor | مشارکت‌کنندهٔ انفرادی | (individual contributor) در اولین کاربرد |
+| <a id="g-career-ladder"></a>career ladder | نردبان شغلی | (career ladder) در اولین کاربرد |
+| <a id="g-design-doc"></a>design doc | سند طراحی | (design doc) در اولین کاربرد |
+| <a id="g-compensation"></a>compensation | حقوق و مزایا | (compensation) در اولین کاربرد |
+| <a id="g-peer"></a>peer | هم‌تراز | (peer) در اولین کاربرد |
+| <a id="g-managing-up"></a>managing up | مدیریت رو به بالا | (managing up) در اولین کاربرد |
+| <a id="g-mentor-manager"></a>mentor-manager | مدیرِ منتور | (mentor-manager) در اولین کاربرد |
+| <a id="g-advocate"></a>advocate | حامی | در معنای مدیری که از ارتقای فرد حمایت می‌کند |
+| <a id="g-benign-neglect"></a>benign neglect | بی‌توجهیِ خوش‌خیم | (benign neglect) در اولین کاربرد |
+| <a id="g-self-review"></a>self-review | خودارزیابی | |
+| <a id="g-work-life-balance"></a>work–life balance | تعادل کار و زندگی | |
+| <a id="g-status-meeting"></a>status meeting | جلسهٔ گزارش وضعیت | |
+| <a id="g-intern-internship"></a>intern / internship | کارآموز / کارآموزی | |
+| <a id="g-new-hire"></a>new hire | تازه‌وارد | |
+| <a id="g-junior"></a>junior | تازه‌کار | در برابر ارشد (senior) |
+| <a id="g-onboarding"></a>onboarding | آشناسازی | (onboarding) در اولین کاربرد |
+| <a id="g-milestone"></a>milestone | نقطهٔ عطف | |
+| <a id="g-pair-programming"></a>pair programming | برنامه‌نویسی زوجی | |
+| <a id="g-unit-testing"></a>unit testing | تست واحدی | |
+| <a id="g-codebase"></a>codebase | کدبیس | |
+| <a id="g-alpha-geek"></a>alpha geek | گیکِ آلفا | (alpha geek) در اولین کاربرد |
+| <a id="g-emotional-labor"></a>emotional labor | کارِ عاطفی | (emotional labor) در اولین کاربرد |
+| <a id="g-soft-skills"></a>soft skills | مهارت‌های نرم | |
+| <a id="g-underrepresented-groups"></a>underrepresented groups | گروه‌های کم‌نمایش | |
+| <a id="g-demo-day"></a>demo day | روزِ دمو | |
+| <a id="g-principal-engineer"></a>principal engineer | principal engineer | حفظ انگلیسی؛ عنوان شغلی |
+| <a id="g-empathy"></a>empathy | همدلی | |
+| <a id="g-pipeline-hiring"></a>pipeline (hiring) | خطِ لولهٔ استخدام | |
+| <a id="g-technical-debt"></a>technical debt | بدهیِ فنی | |
+| <a id="g-on-call"></a>on-call | روی‌کال | نوبت‌بندیِ آماده‌باشِ حضوری/پاسخ‌گویی |
+| <a id="g-refactoring"></a>refactoring | بازآرایی | (refactoring) در اولین کاربرد |
+| <a id="g-process-czar"></a>process czar | تزارِ فرایند | (process czar) در اولین کاربرد |
+| <a id="g-staff-engineer"></a>staff engineer | مهندس استاف | حفظ staff؛ عنوان شغلی |
+| <a id="g-premortem"></a>premortem | پیش‌مرگ | (premortem) در اولین کاربرد |
+| <a id="g-yak-shaving"></a>yak shaving | yak shaving | حفظ انگلیسی؛ کارهای فرعیِ زنجیره‌ای |
+| <a id="g-maker-s-schedule-manager-s-schedule"></a>maker's schedule / manager's schedule | برنامهٔ سازنده / برنامهٔ مدیر | |
+| <a id="g-agile"></a>agile | چابک | |
+| <a id="g-waterfall"></a>waterfall | آبشاری | |
+| <a id="g-influencing-without-authority"></a>influencing without authority | نفوذِ بدونِ اقتدار | |
+| <a id="g-product-manager"></a>product manager | مدیر محصول | |
+| <a id="g-product-roadmap"></a>product roadmap | نقشهٔ راهِ محصول | |
+| <a id="g-silver-bullet"></a>silver bullet | گلولهٔ نقره‌ای | |
+| <a id="g-scope-of-responsibility"></a>scope (of responsibility) | دامنهٔ مسئولیت | |
+| <a id="g-direct-report"></a>direct report | عضو زیرمجموعهٔ مستقیم | |
+| <a id="g-30-60-90-day-plan"></a>30/60/90-day plan | برنامهٔ ۳۰/۶۰/۹۰ روزه | |
+| <a id="g-performance-improvement-plan"></a>performance improvement plan | برنامهٔ بهبودِ عملکرد | (performance improvement plan) در اولین کاربرد |
+| <a id="g-360-review"></a>360 review | ارزیابیِ ۳۶۰ | |
+| <a id="g-delegation-delegator"></a>delegation / delegator | واگذاری / واگذارکننده | |
+| <a id="g-autonomy"></a>autonomy | خودمختاری | |
+| <a id="g-peter-principle"></a>Peter Principle | اصلِ پیتر | (Peter Principle) |
+| <a id="g-up-or-out"></a>up or out | بالا یا بیرون | |
+| <a id="g-coaching-out"></a>coaching out | مربی‌گری به بیرون | |
+| <a id="g-standup-meeting"></a>standup (meeting) | استندآپ | جلسهٔ روزانهٔ کوتاه ایستاده |
+| <a id="g-continuous-feedback"></a>continuous feedback | بازخوردِ مستمر | |
+| <a id="g-mishire"></a>mishire | استخدامِ بد | |
+| <a id="g-self-review"></a>self-review | خودارزیابی | (در ارزیابی ۳۶۰) |
+| <a id="g-grain-of-salt"></a>grain of salt | با تردید | معادلِ فارسیِ تعبیرِ انگلیسی |
+| <a id="g-engineering-lead"></a>engineering lead | راهبرِ مهندسی | عنوان شغلی در RTR |
+| <a id="g-sustainability"></a>sustainability | پایداری | به‌جای «بدهی فنی» در برنامه‌ریزی |
+| <a id="g-shipping-release"></a>shipping / release | انتشار | |
+| <a id="g-brilliant-jerk"></a>brilliant jerk | مزخرفِ درخشان | (brilliant jerk) در اولین کاربرد |
+| <a id="g-noncommunicator"></a>noncommunicator | بی‌ارتباطی | |
+| <a id="g-psychological-safety"></a>psychological safety | امنیتِ روانی | |
+| <a id="g-culture-fit"></a>culture fit | تناسبِ فرهنگی | |
+| <a id="g-retrospective"></a>retrospective | پس‌نگری | جلسهٔ مرور در پایانِ اسپرینت |
+| <a id="g-shield-manager-as"></a>shield (manager as) | سپر | |
+| <a id="g-data-driven"></a>data-driven | داده‌محور | |
+| <a id="g-doubling-rule"></a>doubling rule | قاعدهٔ دوبرابرکردن | |
+| <a id="g-crunch-period"></a>crunch period | دورهٔ فشار | |
+| <a id="g-relatedness"></a>relatedness | پیوند | حسِ پیوندِ میان‌فردی |
+| <a id="g-technical-credibility"></a>technical credibility | اعتبارِ فنی | |
+| <a id="g-sustaining-engineering"></a>sustaining engineering | نگهداشتِ مهندسی | |
+| <a id="g-importance-vs-urgency"></a>importance vs. urgency | اهمیت در برابرِ فوریت | |
+| <a id="g-plate-spinning"></a>plate spinning | چرخاندنِ بشقاب‌ها | استعارهٔ مدیریتِ هم‌زمان |
+| <a id="g-delegation-matrix"></a>delegation matrix | ماتریسِ واگذاری | جدول ۶-۲: سادگی/پیچیدگی × بسامد |
+| <a id="g-warning-signs"></a>warning signs | نشانه‌های هشدار | |
+| <a id="g-in-group-clique"></a>in-group / clique | درون‌گروه / دارومدرمانه | |
+| <a id="g-purpose-based-binding"></a>purpose-based binding | پیوندِ مقصد-محور | |
+| <a id="g-first-team"></a>first team | تیمِ نخست | هم‌ترازان در سراسرِ شرکت |
+| <a id="g-postmortem"></a>postmortem | کالبدشکافیِ حادثه | (postmortem) |
+| <a id="g-feature-toggle"></a>feature toggle | کلیدِ ویژگی | (feature toggle) |
+| <a id="g-escalation-support"></a>escalation (support) | پشتیبانیِ رده‌بالا | (escalation) |
+| <a id="g-burnout"></a>burnout | فرسودگی | |
+| <a id="g-skip-level-meeting"></a>skip-level meeting | جلسهٔ غیرمستقیم | با اعضایِ زیرمجموعهٔ غیرمستقیم |
+| <a id="g-open-door-policy"></a>open-door policy | سیاستِ درِ باز | |
+| <a id="g-managing-up"></a>managing up | مدیریتِ رو‌به‌بالا | (در این فصل: نمایشِ خوب به مدیرِ بالاتر) |
+| <a id="g-people-pleaser"></a>people pleaser | خوش‌نودِ آدم‌ها | (people pleaser) در اولین کاربرد |
+| <a id="g-control-freak"></a>control freak | وسواسیِ کنترل | (control freak) در اولین کاربرد |
+| <a id="g-taskmaster"></a>taskmaster | کارگزارِ سخت‌گیر | |
+| <a id="g-reference-check"></a>reference check | بررسیِ مراجع | |
+| <a id="g-servant-leadership"></a>servant leadership | رهبریِ خدمتگزار | |
+| <a id="g-black-box-team-as"></a>black box (team as) | جعبهٔ سیاه | استعارهٔ تیم در دیباگِ سازمانی |
+| <a id="g-schr-dinger-s-cat"></a>Schrödinger's cat | گربهٔ شرودینگر | مشاهده، نتیجه را تغییر می‌دهد |
+| <a id="g-tiebreaker"></a>tiebreaker | داورِ نهایی | |
+| <a id="g-gut-check"></a>gut check | حسِ درونی | |
+| <a id="g-nudging"></a>nudging | هل‌دادنِ ملایم | یکی از چهار کارِ مدیریتی گرو |
+| <a id="g-role-modeling"></a>role modeling | الگوسازیِ نقش | |
+| <a id="g-r-d"></a>R&D | پژوهش و توسعه | حفظ مخفف |
+| <a id="g-visionary"></a>visionary | روشن‌بین | (visionary) در این فصل |
+| <a id="g-ground-game"></a>ground game | بازیِ زمینی | استعارهٔ اجرای جزئی‌محور |
+| <a id="g-figurehead"></a>figurehead | چهرهٔ تشریفاتی | |
+| <a id="g-cone-of-silence"></a>cone of silence | مخروطِ سکوت | اختلافاتِ تیمِ رهبری به بیرون نمی‌رود |
+| <a id="g-the-echo"></a>The Echo | پژواک | اثرِ رفتارِ رهبر بر فرهنگِ تیم |
+| <a id="g-true-north"></a>True North | قطب‌نمایِ شمالی | اصولِ بنیادیِ هر کارکرد |
+| <a id="g-culture-of-fear"></a>culture of fear | فرهنگِ ترس | |
+| <a id="g-first-team-focus"></a>first-team focus | تمرکزِ تیمِ نخست | (فصل ۶) |
+| <a id="g-scrappy-startup"></a>scrappy startup | استارتاپِ جوانمرد | مدلِ بی‌ساختارِ نخستین |
+| <a id="g-culture-fit"></a>culture fit | تناسبِ فرهنگی | بر اساسِ ارزش‌ها نه دوستی |
+| <a id="g-career-ladder"></a>career ladder | نردبانِ شغلی | |
+| <a id="g-salary-band"></a>salary band | باندِ حقوقی | بازهٔ حداقل-حداکثرِ هر سطح |
+| <a id="g-keystone-promotion"></a>keystone promotion | ارتقای سنگ‌بنا | جشن‌گرفته و مشترک |
+| <a id="g-up-or-out"></a>up or out | بالا یا بیرون | |
+| <a id="g-conway-s-law"></a>Conway's Law | قانونِ کانوی | طراحی‌ها رونوشتِ ساختارِ ارتباطی‌اند |
+| <a id="g-pod-squad"></a>pod / squad | پاد / اسکواد | تیمِ بین‌وظیفه‌ای |
+| <a id="g-postmortem-learning-review"></a>postmortem / learning review | کالبدشکافی / مرورِ یادگیری | |
+| <a id="g-architecture-review"></a>architecture review | بازبینیِ معماری | |
+| <a id="g-linter"></a>linter | linter | حفظ انگلیسی؛ ابزارِ قالب‌بندیِ خودکار |
 
 قواعد:
 - اگر معادل فارسی دقیق و رایج وجود ندارد، اصطلاح انگلیسی حفظ شود.
