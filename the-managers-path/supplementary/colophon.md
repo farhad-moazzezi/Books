@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:colophon:1 START -->
 # کولوفون
 
@@ -5,3 +7,5 @@
 
 قلم‌های جلد: URW Typewriter و Guardian Sans. قلمِ متن: Adobe Minion Pro؛ قلمِ عنوان‌ها: Adobe Myriad Condensed؛ و قلمِ کد: Ubuntu Mono از Dalton Maag.
 <!-- unit:colophon:1 END -->
+
+</div>

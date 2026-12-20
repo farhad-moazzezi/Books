@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:chapter-6:1 START -->
 # فصل ۶. مدیریت چندین تیم
 
@@ -355,3 +357,5 @@
 
 [^3]: تام کریستینسن (Tom Christiansen)، برایان د فوی (brian d foy)، لری وال (Larry Wall) و جان اوروانت (Jon Orwant)، *برنامه‌نویسی پرل* (Programming Perl)، ویرایشِ چهارم (سباستوپول، کالیفرنیا: O'Reilly، ۲۰۱۲).
 <!-- unit:chapter-6:21 END -->
+
+</div>

@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:chapter-7:1 START -->
 # فصل ۷. مدیریت مدیران
 
@@ -455,3 +457,5 @@
 
 [^1]: اندرو اس. گرو (Andrew S. Grove)، *مدیریتِ با بازدهِ بالا* (High Output Management) (نیویورک: Vintage Books، ۱۹۸۳).
 <!-- unit:chapter-7:28 END -->
+
+</div>

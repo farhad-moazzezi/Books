@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:introduction:1 START -->
 # مقدمه
 
@@ -82,3 +84,5 @@
 
 [^1]: مارکوس باکینگهام (Marcus Buckingham) و کرت کافمن (Curt Coffman)، *اول، همهٔ قواعد را بشکنید: آنچه بزرگ‌ترین مدیرانِ جهان متفاوت انجام می‌دهند* (First, Break All the Rules: What the World's Greatest Managers Do Differently) (نیویورک: Simon & Schuster، ۱۹۹۹).
 <!-- unit:introduction:3 END -->
+
+</div>

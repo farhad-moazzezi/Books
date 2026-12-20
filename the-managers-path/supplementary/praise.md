@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:praise:1 START -->
 # نظراتی دربارهٔ کتاب «مسیر مدیر»
 
@@ -17,3 +19,5 @@
 >
 > — مارک هدلند (Marc Hedlund)، مدیرعامل Skyliner؛ معاون مهندسی سابق (VP Engineering) در Stripe و Etsy
 <!-- unit:praise:1 END -->
+
+</div>

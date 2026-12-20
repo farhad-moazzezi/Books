@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:chapter-8:1 START -->
 # فصل ۸. لیگ‌های بزرگ
 
@@ -446,3 +448,5 @@ CTOیی که اختیارِ مدیریت را هم ندارد باید بتوا�
 
 [^2]: پاتریک لنسیونی (Patrick Lencioni)، *پنج اختلالِ یک تیم: افسانه‌ای دربارهٔ رهبری* (The Five Dysfunctions of a Team: A Leadership Fable) (سان‌فرانسیسکو: Jossey-Bass، ۲۰۰۲).
 <!-- unit:chapter-8:25 END -->
+
+</div>

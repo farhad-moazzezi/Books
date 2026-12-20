@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:chapter-9:1 START -->
 # فصل ۹. بوت‌استرپ کردن فرهنگ
 
@@ -299,3 +301,5 @@
 
 [^1]: جان گال (John Gall)، *سیستم‌انتکس: سیستم‌ها واقعاً چگونه کار می‌کنند و به‌ویژه چگونه شکست می‌خورند* (Systemantics: How Systems Really Work and Especially How They Fail) (نیویورک: Quadrangle/The New York Times Book Co، ۱۹۷۵).
 <!-- unit:chapter-9:20 END -->
+
+</div>

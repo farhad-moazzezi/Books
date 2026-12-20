@@ -1,3 +1,5 @@
+<div dir="rtl" lang="fa">
+
 <!-- unit:title-and-copyright:1 START -->
 # مسیر مدیر
 
@@ -43,3 +45,5 @@
 
 [LSI]
 <!-- unit:title-and-copyright:1 END -->
+
+</div>
