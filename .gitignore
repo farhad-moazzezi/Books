@@ -1,0 +1,6 @@
+.idea
+.venv
+*.json
+extraction
+pending
+scripts
